@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Lab 9 Portfolio</title>
+
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Roboto&display=swap");
+
+      body {
+        margin: 0;
+        font-family: Roboto;
+        background: #ffffff;
+      }
+
+      .container {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 20px;
+        padding: 20px;
+      }
+
+      .block {
+        padding: 10px;
+      }
+
+      h2 {
+        font-family: Montserrat;
+      }
+
+      .logo {
+        width: 120px;
+        margin-bottom: 20px;
+      }
+
+      .color-box {
+        width: 40px;
+        height: 40px;
+        margin-top: 10px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="container">
+      <div class="block">
+        <h2>Логотип і слоган:</h2>
+
+        <img src="logo1.png" class="logo" /><br />
+        <img src="logo2.png" class="logo" /><br />
+        <img src="logo3.png" class="logo" /><br />
+
+        <h2>Кольори:</h2>
+
+        <div class="color-box" style="background: #3b82f6"></div>
+        <p>#3b82f6 RGB(59,130,246)</p>
+
+        <div class="color-box" style="background: #0000ff"></div>
+        <p>#0000ff RGB(0,0,255)</p>
+      </div>
+
+      <div class="block" style="background: #444; color: white; padding: 20px">
+        <p>
+          Логотип створений на основі ініціалів DM.<br />
+          Він відображає персональний бренд.<br /><br />
+
+          Синій колір символізує надійність і технології.<br />
+          Мінімалізм підкреслює сучасний стиль.
+        </p>
+      </div>
+
+      <div class="block">
+        <h2>Шрифти:</h2>
+
+        <p
+          style="
+            font-family: Montserrat;
+            font-size: 18px;
+            font-weight: bold;
+            color: #0066ff;
+          "
+        >
+          Заголовок: Montserrat Bold
+        </p>
+
+        <p>
+          abcdefghijklmnopqrstuvwxyz<br />
+          ABCDEFGHIJKLMNOPQRSTUVWXYZ<br />
+          1234567890
+        </p>
+
+        <p style="font-family: Roboto; font-size: 16px">Основний: Roboto</p>
+        <p>
+          abcdefghijklmnopqrstuvwxyz<br />
+          ABCDEFGHIJKLMNOPQRSTUVWXYZ<br />
+          1234567890
+        </p>
+
+        <br />
+
+        <h2>Кнопки:</h2>
+
+        <div
+          style="background: #3b82f6; color: white; padding: 10px; width: 120px"
+        >
+          Portfolio
+        </div>
+
+        <br />
+
+        <div style="border: 2px solid #3b82f6; padding: 10px; width: 120px">
+          PORTFOLIO
+        </div>
+
+        <br />
+
+        <h2>GIF:</h2>
+
+        <img src="banner.gif" width="200" />
+      </div>
+    </div>
+  </body>
+</html>
